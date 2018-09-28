@@ -1,6 +1,5 @@
-Privacy Policy
-
-Sahin Atam built the Animals Game app as an Ad Supported app. This SERVICE is provided by Sahin Atam at no cost and is intended for use as is. 
+Animals Game Privacy Policy
+Nihasmata built the Animals Game app as a Free app. This SERVICE is provided by Nihasmata at no cost and is intended for use as is. 
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service. 
 
@@ -56,4 +55,3 @@ I may update our Privacy Policy from time to time. Thus, you are advised to revi
 Contact Us
 
 If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me (atam.sahin@gmail.com)
-
